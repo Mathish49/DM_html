@@ -1,0 +1,262 @@
+*{
+  list-style-type: none;
+}
+
+.haut{
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  font-family: 'Poppins';
+  font-size: 1.5rem;
+}
+
+
+.hautl{
+  display: flex ;
+  justify-content: space-around;
+}
+
+
+.L1{
+  display:flex;
+  justify-content: space-around;
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+
+
+
+.L1 li{
+  border-radius:20px;
+  border:3px solid black;
+  flex:1;
+  width: 250px;
+  height: 150px;
+  display:flex;
+  align-items: center;
+  justify-content:center ;
+  object-fit: cover;
+  margin:10px;
+}
+
+
+.footerheader {
+  height: 100%;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  font-family: "BBH Sans Bartle", sans-serif;
+  
+}
+
+
+.header{
+    font-size: 36px;
+    display:  flex ;
+    justify-content: space-around;
+    top: 0;
+    left: 0;
+    width: 100%;
+    align-items: center;
+    border: thick double #A0A0A0;
+    border-left-style: none;
+    border-top-style: none;
+    border-right-style: none;
+    padding: 10px;
+    margin:0;
+}
+
+.head_head{
+  padding: 5px;
+}
+
+.footer {
+    margin: 0;
+    display:  flex ;
+    justify-content: space-around;
+    width: 100%;
+    border: thick double #A0A0A0;
+    border-left-style: none;
+    border-right-style: none;
+    border-bottom-style: none;
+    padding: 30px;
+    font-family: 'Poppins';
+}
+
+.footer_head{
+  text-align: center;
+  transition: transform 0.3s ease;
+  padding: 3px;
+}
+
+.footer_item{
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+
+.footer_item:hover {
+  transform: scale(1.2);
+}
+
+.head_logo img {
+  width: 120px;
+  height: auto;
+  object-fit: contain;
+}
+
+.vitrine {
+   font-family: "BBH Sans Bartle", sans-serif;
+}
+
+
+
+
+
+/*animation d'apparition */
+.v1 {
+  transition: translate 0.8s ease-out;
+
+  @starting-style {
+    translate: -100% 0;
+  }
+}
+
+
+.v2 {
+  transition: translate 0.8s ease-out;
+
+  @starting-style {
+    translate: 100% 0;
+  }
+}
+
+.v3 {
+  transition: translate 0.8s ease-out;
+
+  @starting-style {
+    translate: -100% 0;
+  }
+}
+
+.v4 {
+  transition: opacity 0.8 ease-in-out;
+  opacity: 1;
+
+  @starting-style {
+    opacity: 0;
+  }
+}
+
+.v5 {
+  transition: translate 0.8s ease-out;
+
+  @starting-style {
+    translate: 100% 0;
+  }
+}
+
+.v6 {
+  transition: translate 0.8s ease-out;
+  z-index: 0;
+
+  @starting-style {
+    translate: 0 500%;
+  }
+}
+/*fin anim*/
+
+/*fin gradient*/
+
+/*===== couleur et type */
+body {
+  background-color: #e9e6ff;
+  color: #1f1a3a;
+}
+
+.footerheader {
+  border-color: #c4a8ff;
+  background-color: #f5f3ff;
+}
+
+.footerheader a {
+  color: #b25fff;
+}
+
+.footerheader a:hover {
+  color: #ff8dd9;
+}
+
+.changement-de-theme {
+  display: flex;
+  align-self: center;
+  justify-self: flex-end;
+}
+
+body:has(.changement-de-theme input:checked) {
+  background-color: #1c1a2e;
+  color: #f3f3f3;
+}
+
+body:has(.changement-de-theme input:checked) .head_logo {
+  filter: brightness(0) invert(1);
+}
+
+body:has(.changement-de-theme input:checked) .header,
+body:has(.changement-de-theme input:checked) .footer {
+  border-color: #a259ff;
+  background-color: #1c1a2e;
+}
+
+body:has(.changement-de-theme input:checked) .footerheader a {
+  color: #ff6ec7;
+}
+
+body:has(.changement-de-theme input:checked) .footerheader a:hover {
+  color: #00f0ff;
+}
+
+body:has(.changement-de-theme input:checked) .L1 li {
+  border: 2px solid #a259ff;
+  background: #251f3e;
+}
+ /* couleurs boites*/
+.L1 li {
+  border: 2px solid #c4a8ff;
+  background: #ffffff;
+  transition: background-color 0.5s ease;
+}
+
+.v1:hover {background-color: #9B72FF;}
+.v2:hover {background-color: #FF5C8D;}
+.v3:hover {background-color: #00B0FF;}
+.v4:hover {background-color: #FFDF00;}
+.v5:hover {background-color: #00FF91;}
+.v6:hover {background-color: #B07DFF;}
+
+body:has(.changement-de-theme input:checked) .v1:hover {background-color: #9B72FF;}
+body:has(.changement-de-theme input:checked) .v2:hover {background-color: #FF5C8D;}
+body:has(.changement-de-theme input:checked) .v3:hover {background-color: #00B0FF;}
+body:has(.changement-de-theme input:checked) .v4:hover {background-color: #FFDF00;}
+body:has(.changement-de-theme input:checked) .v5:hover {background-color: #00FF91;}
+body:has(.changement-de-theme input:checked) .v6:hover {background-color: #B07DFF;}
+
+/*fin couleurs*/
+
+/* taille images*/
+.v5 img {
+  max-width: 23%;
+}
+
+.v6 img {
+  display: flex;
+  justify-self: start;
+  max-width: 8%;
+}
+
+.vitrine p {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 1;
+  transition: opacity 0.3s ease;
+}
